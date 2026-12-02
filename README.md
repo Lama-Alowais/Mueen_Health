@@ -9,7 +9,8 @@
 1. افتح [دفتر المشروع `Mueen_Health.ipynb`](./Mueen_Health.ipynb) في [Google Colab](https://colab.research.google.com/) أو Jupyter. في Colab، يمكنك لصق رابط الملف على GitHub من **File → Open notebook → GitHub**.
 2. اختر **Runtime → Run all** في Colab لتشغيل جميع الخلايا بالترتيب.
 3. انتقل إلى قسم **7. واجهة المحادثة**. تظهر واجهة المستخدم أسفل آخر خلية كود. اكتب سؤالك واضغط **إرسال** أو اختر أحد أزرار الخدمات السريعة.
-
+4. ادخل على الرابط التالي لتجربة المشروع : https://mueen-health-demo.talentedbrioche8.chatgpt.site
+   
 ## أسئلة للتجربة
 
 - متى أقرب موعد متاح لعيادة الأسنان؟
